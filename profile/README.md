@@ -22,9 +22,11 @@ Aimeice is an AI engineering company based in Kyiv. We find where you lose leads
 2. We build the first system and put it live
 3. We run it for you or hand it over to your team
 
-## Our product
+## Our products
 
+- [SARA](https://sara.recruithub.digital): applicant tracking system built for AI agents, works with Claude and ChatGPT
 - [XLIFF AI](https://xliffai.com): AI translation for XLIFF localization files that keeps the file structure intact
+- [Eva-App](https://eva-app.biz): building evacuation time calculator with automatic PDF reports for fire safety specialists in Ukraine
 
 ## Talk to us
 
